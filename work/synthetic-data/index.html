@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9faf7">
+  <title>Synthetic data &amp; simulation — Piyush Kumar</title>
+  <meta name="description" content="Controllable generation and physics-based simulation give us ways to create supervision and question what a model is learning.">
+  <link rel="canonical" href="https://piyushk7284.github.io/work/synthetic-data/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Synthetic data &amp; simulation — Piyush Kumar">
+  <meta property="og:description" content="Controllable generation and physics-based simulation give us ways to create supervision and question what a model is learning.">
+  <meta property="og:url" content="https://piyushk7284.github.io/work/synthetic-data/">
+  <meta property="og:image" content="https://piyushk7284.github.io/assets/social-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+  <link rel="stylesheet" href="../../styles.css?v=20261227-project-pages">
+  <script src="../../script.js?v=20261227-physical-ai" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="../../#home" aria-label="Piyush Kumar, home">piyush<span class="wordmark-dot">.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="../../#about">About</a>
+      <a href="../../#work">Work</a>
+      <a href="../../#tinkering">Tinkering</a>
+      <a href="../../#contact">Say hello</a>
+    </nav>
+  </header>
+  <main id="main" class="case-layout wrap">
+    <aside class="case-nav" aria-label="Project navigation">
+      <a class="text-link" href="../../#work">All selected work</a>
+      <p class="case-nav-label">ON THIS PAGE</p>
+      <nav aria-label="On this page"><a href="#problem">The question</a><a href="#approach">Approach</a><a href="#evidence">Evidence &amp; references</a><a href="#limitations">Limits &amp; reflections</a></nav>
+    </aside>
+    <article class="case-study">
+      <header class="case-heading">
+        <p class="eyebrow">SYNTHETIC DATA &amp; SIMULATION</p>
+        <h1>Can better data teach the right things?</h1>
+        <p class="case-summary">Controllable generation and physics-based simulation give us ways to create supervision and question what a model is learning.</p>
+        <p class="case-meta">Qure.ai · Diffusion models, GANs, and image formation</p>
+      </header>
+      <section class="case-section" id="problem" aria-labelledby="problem-title"><h2 id="problem-title">The question</h2><p>Medical data is difficult to collect and annotate. Even when images are available, the training set can entangle an abnormality with something incidental, such as the patient’s age.</p><p>I work on generating data whose properties we can control, with attention to both image formation and the cues that learning algorithms use.</p></section>
+      <section class="case-section" id="approach" aria-labelledby="approach-title"><h2 id="approach-title">Approach</h2><h3>Control a nodule’s appearance</h3><p>I co-authored work on mask-conditioned diffusion with per-characteristic LoRA adapters. Composing the adapters with orthogonality regularization helps reduce interference while controlling nodule size, shape, and radiological appearance.</p>
+ <h3>Create paired supervision from CT</h3><p>As joint first author on anatomy-decomposed CT projection research, I worked on a pipeline using per-tissue polychromatic attenuation, iterative bone segmentation, 3D component pruning, and density-domain inpainting to produce pixel-aligned supervision.</p><p>Synthetic pairs train predict-and-subtract bone-suppression models. The study evaluates transfer to four public chest X-ray datasets without per-dataset adaptation, with downstream detection assessed using RetinaNet and Faster R-CNN.</p>
+ <h3 id="age-confounding">Challenge age-related shortcuts</h3><p>For some abnormalities, the available positive examples come mostly from older patients. A model can learn age-related appearance as a proxy for disease. We trained a variant of CycleGAN to synthetically age and de-age chest X-rays, varying age-related appearance with the aim of reducing that reliance.</p></section>
+      <section class="case-section" id="evidence" aria-labelledby="evidence-title"><h2 id="evidence-title">Evidence &amp; references</h2><ul class="publication-list"><li><span class="status-label">MIDL 2026 · Co-author</span><a href="https://proceedings.mlr.press/v315/singh26a.html">A Diffusion-Driven Fine-Grained Nodule Synthesis Framework for Enhanced Lung Nodule Detection from Chest Radiographs</a><p>Published evaluations include downstream nodule detection and radiologist assessments of fine-grained controllability.</p></li>
+ <li><span class="status-label">arXiv · Joint first author · Under review at Medical Image Analysis</span><a href="https://arxiv.org/abs/2609.24937">Anatomy-Decomposed Chest CT Projections as Scalable Supervision for Bone Suppression in Chest Radiographs</a></li>
+ <li><span class="status-label">Under review at CVPR 2027</span><p>Bone-Restricted Age Translation for Coronary Calcium Detection on Chest Radiographs</p></li>
+ <li id="patent"><span class="status-label">Published patent application · Co-inventor</span><a href="https://www.quickcompany.in/patents/202521074105-3115">A System and a Method for Controlled Generation of Synthetic Features</a><p>IN 202521074105 A · Published application, 2025</p></li></ul>
+ <div class="resource-actions"><a class="text-link" href="https://huggingface.co/qureaiorg/bone-suppression">Get the bone-suppression model</a><a class="text-link" href="https://huggingface.co/spaces/qureaiorg/bone-suppression-chest-xray">Try the demo</a></div></section>
+      <section class="case-section" id="limitations" aria-labelledby="limitations-title"><h2 id="limitations-title">Limits &amp; reflections</h2><p>Visual realism, controllability, and downstream usefulness are different questions. Image generation needs evaluation against the task it is intended to support, including transfer to real data.</p><p>Synthetic age translation is intended to reduce an age-related shortcut. It does not, by itself, establish that a model is free from confounding. The age-translation work remains under review.</p></section>
+      <nav class="project-pagination" aria-label="More work"><a href="../geometry-language/">Next: Geometry &amp; language</a><a href="../../#work">All selected work</a></nav>
+    </article>
+  </main>
+  <footer class="site-footer wrap"><span>© <span id="year">2026</span> Piyush Kumar</span><span>Always a work in progress.</span><div><a href="https://github.com/piyushk7284">GitHub</a><a href="https://www.linkedin.com/in/piyush-kumar-/">LinkedIn</a></div></footer>
+</body>
+</html>

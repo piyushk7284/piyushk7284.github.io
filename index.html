@@ -14,7 +14,7 @@
   <meta property="og:image" content="https://piyushk7284.github.io/assets/social-card.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="styles.css?v=20261227-physical-ai">
+  <link rel="stylesheet" href="styles.css?v=20261227-project-pages">
   <script src="script.js?v=20261227-physical-ai" defer></script>
 </head>
 <body>
@@ -145,69 +145,55 @@
     </section>
 
     <section class="about section wrap" id="about" aria-labelledby="about-title">
-      <div class="section-aside">
-        <p class="eyebrow">THE THREAD THAT CONNECTS IT ALL</p>
-      </div>
+      <div class="section-aside"><p class="eyebrow">A LITTLE ABOUT ME</p></div>
       <div class="section-body">
-        <h2 id="about-title">From “it works”<br>to “why does it work?”</h2>
+        <h2 id="about-title">Curiosity, with a<br>mathematical streak.</h2>
         <div class="prose">
-          <p>I’m Piyush, an applied mathematician and AI researcher. What motivates me is understanding things from first principles: taking something that seems opaque, pulling apart its assumptions, and finding the structure underneath.</p>
-          <p>That curiosity led me from <a href="https://www.iitb.ac.in/">IIT Bombay</a> to applied mathematics at the <a href="https://www.tum.de/en/">Technical University of Munich</a>. I wanted a language for asking more precise questions, whether about how a neural network behaves, how information moves, or how a physical process becomes an image.</p>
-          <p>What I love about mathematics is the feeling of a complicated idea becoming clear. Following it back to a few simple principles, seeing how the pieces connect, and realizing that the same structure appears somewhere entirely different.</p>
-          <p>It gives me a way to question my intuition, make assumptions explicit, and understand why something works. That’s the habit I bring to building: look closely, find the underlying structure, and work outward from there.</p>
-          <p>I enjoy moving between the mathematical foundations and the implementation. Geometry and optimization interest me as much as C/C++, CUDA, and computer architecture. For me, building a great product starts with understanding it end to end: the assumptions in the model, the system around it, and the problem it needs to solve.</p>
-          <p>Lately, I’ve been exploring physical AI. I’m drawn to the way it brings an understanding of the real world together with learning, perception, and action. It feels like a natural place to put that curiosity to work on hard, tangible problems.</p>
+          <p>I’m Piyush, an applied mathematician and AI researcher. I like following complicated ideas back to a few simple principles, then building something useful from what I learn.</p>
+          <p>What I love about mathematics is the moment an idea becomes clear. It gives me a way to question intuition, make assumptions explicit, and find the same structure in seemingly different problems.</p>
+        </div>
+        <div class="current-focus"><span class="focus-label">Currently exploring</span><p>Physical AI: bringing perception, learning, and an understanding of the real world together.</p></div>
+        <div class="prose personal-note">
           <p id="beyond-work">Outside maths and AI, I play badminton, take good food very seriously, and enjoy retro music, progressive rock, and sci-fi. I’ll happily wait twenty minutes for a prog-rock song to reach the chorus. Dinner gets no such leniency.</p>
         </div>
-        <p class="pull-thought">Understand the pieces.<br>Question the assumptions.<br>Build something useful.</p>
       </div>
     </section>
 
     <section class="work section wrap" id="work" aria-labelledby="work-title">
-      <div class="section-aside"><p class="eyebrow">IDEAS INTO PRACTICE</p></div>
+      <div class="section-aside"><p class="eyebrow">SELECTED WORK</p></div>
       <div class="section-body">
-        <h2 id="work-title">Where that curiosity<br>has taken me.</h2>
-        <p class="section-intro">At <a href="https://www.qure.ai/">Qure.ai</a>, I work on medical image understanding, vision-language models, and the connection between visual perception and reasoning.</p>
-        <p class="section-intro">My contributions have helped shape products including <a href="https://www.qure.ai/product/lung-nodule-management">qXR for early lung cancer detection</a> and <a href="https://www.qure.ai/platform">qCT CAC for coronary artery calcium analysis</a>. qCT CAC received <a href="https://www.accessdata.fda.gov/cdrh_docs/pdf26/K262558.pdf">FDA 510(k) clearance in November 2026</a>. Seeing research become a product brings the details into focus: what the model learns, how the system behaves, and whether it helps with the problem at hand. A few threads across my work and research:</p>
-        <article class="exploration" id="synthetic-data">
-          <div class="work-category">SIMULATION &amp; SYNTHETIC DATA</div>
-          <h3>Can better data help models<br>learn the right things?</h3>
-          <p>Medical data is difficult to collect and annotate. I work on controllable image generation and physics-based simulation, from diffusion models that let us vary a nodule’s appearance to CT-derived X-rays that provide anatomically paired training data.</p>
-          <p id="age-confounding">Synthetic data also gives us a way to challenge shortcuts. When positive examples of an abnormality come mostly from older patients, a model can use age-related appearance as a proxy for disease. We trained a variant of CycleGAN to synthetically age and de-age chest X-rays, varying age-related appearance in the training data with the aim of reducing that reliance.</p>
-          <p class="research-reference"><span class="research-status">Under review at CVPR 2027</span><br>Bone-Restricted Age Translation for Coronary Calcium Detection on Chest Radiographs</p>
-          <p class="work-reflection">What should synthetic data preserve, and what should it let us change?</p>
-          <div class="work-links">
-            <a href="https://proceedings.mlr.press/v315/singh26a.html">Nodule synthesis · MIDL 2026</a>
-            <a href="https://arxiv.org/abs/2609.24937">CT-to-X-ray research · arXiv</a>
-            <a href="https://huggingface.co/qureaiorg/bone-suppression">Bone-suppression model · Hugging Face</a>
-            <a href="https://huggingface.co/spaces/qureaiorg/bone-suppression-chest-xray">Try the bone-suppression demo</a>
-          </div>
-          <aside class="research-note" aria-label="Related patent application">
-            <p class="research-note-label">PATENT APPLICATION</p>
-            <p class="patent-title"><a href="https://www.quickcompany.in/patents/202521074105-3115">A System and a Method for Controlled Generation of Synthetic Features</a></p>
-            <p class="research-reference">Co-inventor · IN 202521074105 A · Published application, 2025</p>
-          </aside>
-        </article>
-        <article class="exploration">
-          <div class="work-category">VISION & LANGUAGE</div>
-          <h3>Seeing a finding is one thing.<br>Explaining it is another.</h3>
-          <p>My work on cardiac vision-language models connects visual findings with reporting and radiological reasoning across CT protocols. I’m interested in the step between recognizing a pattern and describing what it means.</p>
-          <p class="work-reflection">How do we connect what a model sees with what it says?</p>
-        </article>
-        <article class="exploration" id="thesis">
-          <div class="work-category">OPTIMAL TRANSPORT &amp; NLP</div>
-          <h3>Can geometry help us<br>compare meaning?</h3>
-          <p>Two sentences can use the same words and mean different things. My master’s thesis at <a href="https://www.tum.de/en/">TU Munich</a> explored Wasserstein distances and optimal transport as a way to reason about similarity between texts: represent documents as distributions of word embeddings, then ask how much it costs to transport one into the other.</p>
-          <p>I studied the theory and computational trade-offs behind this view, including Word Mover’s Distance, entropic regularization, and Sinkhorn’s algorithm. I also examined how self-attention and Gromov–Wasserstein formulations bring sentence structure into the comparison, addressing information that a bag-of-words representation loses.</p>
-          <p class="work-reflection">What I found compelling: a question about language becomes a problem in geometry, probability, and optimization.</p>
-          <p class="research-reference">Master’s thesis · TU Munich · 2024<br>Wasserstein Distances and their Applications in Natural Language Processing</p>
-        </article>
-        <article class="exploration">
-          <div class="work-category">MATHEMATICAL FOUNDATIONS</div>
-          <h3>What makes a neural network tick?</h3>
-          <p>At <a href="https://www.tum.de/en/">TUM</a>, I explored neural network kernels through functional analysis and probability. At <a href="https://www.iisc.ac.in/web/">IISc</a>, I worked on optimization methods for estimating Lipschitz constants, a way to study how sensitive a network is to changes in its input.</p>
-          <p class="work-reflection">Different tools, same impulse: make the black box something we can reason about.</p>
-        </article>
+        <h2 id="work-title">Questions I’ve<br>worked on.</h2>
+        <p class="section-intro">Research and products, from medical imaging to the mathematics of learning.</p>
+        <div class="work-grid">
+          <article class="work-card" id="medical-ai">
+            <p class="work-category">MEDICAL VISION &amp; REASONING</p>
+            <h3>How does a finding<br>become useful?</h3>
+            <p>Medical image understanding, coronary calcium quantification, and cardiac vision-language models at <a href="https://www.qure.ai/">Qure.ai</a>.</p>
+            <p class="card-evidence">Contributions to <a href="https://www.qure.ai/product/lung-nodule-management">qXR’s lung cancer work</a> and <a href="https://www.qure.ai/platform">qCT CAC</a>.<br><a href="https://www.accessdata.fda.gov/cdrh_docs/pdf26/K262558.pdf">qCT CAC · FDA 510(k) cleared</a></p>
+            <a class="text-link card-link" href="work/medical-ai/" aria-label="Explore medical vision and reasoning">Explore the work</a>
+          </article>
+          <article class="work-card" id="synthetic-data">
+            <p class="work-category">SYNTHETIC DATA &amp; SIMULATION</p>
+            <h3>Can better data teach<br>the right things?</h3>
+            <p>Controllable generation and physics-based simulation for scarce annotations and age-related shortcuts in chest X-rays.</p>
+            <p class="card-evidence" id="age-confounding"><a href="https://proceedings.mlr.press/v315/singh26a.html">MIDL 2026</a> · <a href="work/synthetic-data/#age-confounding">CVPR 2027 under review</a><br><a href="work/synthetic-data/#patent">Published patent application</a></p>
+            <a class="text-link card-link" href="work/synthetic-data/" aria-label="Explore synthetic data and simulation">Explore the work</a>
+          </article>
+          <article class="work-card" id="thesis">
+            <p class="work-category">GEOMETRY &amp; LANGUAGE</p>
+            <h3>Can geometry help us<br>compare meaning?</h3>
+            <p>My thesis on Wasserstein distances, computational optimal transport, and the role of sentence structure in comparing texts.</p>
+            <p class="card-evidence">Master’s thesis<br><a href="https://www.tum.de/en/">TU Munich</a> · 2024</p>
+            <a class="text-link card-link" href="work/geometry-language/" aria-label="Explore my thesis on geometry and language">Explore the work</a>
+          </article>
+          <article class="work-card" id="foundations">
+            <p class="work-category">NEURAL-NETWORK FOUNDATIONS</p>
+            <h3>What makes a neural<br>network tick?</h3>
+            <p>Kernel theory and Lipschitz-constant estimation, connecting functional analysis, probability, and optimization to network behavior.</p>
+            <p class="card-evidence">Research assistantships<br><a href="https://www.tum.de/en/">TUM</a> · <a href="https://www.iisc.ac.in/web/">IISc</a></p>
+            <a class="text-link card-link" href="work/neural-foundations/" aria-label="Explore neural-network foundations">Explore the work</a>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -220,15 +206,13 @@
         <article class="tinker-project">
           <div class="work-category">LOCAL VIDEO INTELLIGENCE</div>
           <h3>video-lakehouse</h3>
-          <p>I built a local-first system for searching CCTV footage in plain language. It detects and tracks objects, indexes them for semantic search, and combines rule-based detectors with a lightweight verifier for alerts.</p>
-          <p>Built for the edge, it brings together visual understanding, local compute, and the practical constraints of real hardware.</p>
+          <p>Built for the edge: a local-first CCTV system combining object detection, tracking, semantic search, and rule-based alerts with a lightweight verifier.</p>
           <a class="text-link" href="https://github.com/piyushk7284/Semantic_video_data_lake">View video-lakehouse on GitHub</a>
         </article>
         <article class="tinker-project">
           <div class="work-category">SENSOR DATA &amp; MACHINE LEARNING</div>
           <h3>Sleep efficiency &amp; staging</h3>
-          <p>I built a wearable sleep-staging pipeline that combines accelerometry and PPG with multi-scale heart-rate variability, respiratory variability, and motion features for four-stage classification on 30-second epochs.</p>
-          <p>The project includes LDA classifiers, spectrogram-based ResUNet inference, and a streaming C engine that extracts a selected 45-feature physiological representation for embedded integration.</p>
+          <p>Wearable sleep staging from accelerometry and PPG, combining HRV/RRV and motion features, LDA classification, ResUNet inference, and streaming C feature extraction.</p>
           <a class="text-link" href="https://github.com/piyushk7284/SleepEfficiencyAndStagingPython">View sleep project on GitHub</a>
         </article>
       </div>

@@ -28,7 +28,9 @@ An optional Actions workflow is saved at `.github/pages-workflow.example.yml`. I
 
 ## Edit
 
-- `index.html`: personal narrative, selected research, side projects, a compact education/experience sidebar, and contact links.
+- `index.html`: short personal introduction, four selected-work cards, side projects, education/experience sidebar, and contact links.
+- `work/*/index.html`: dedicated technical pages for medical AI, synthetic data, geometry and language, and neural-network foundations. Each covers the question, approach, evidence, and limitations.
+- `sitemap.xml`: the homepage and all four technical pages.
 - `styles.css`: responsive layout, colors, typography, print styles, and reduced-motion support.
 - `script.js`: the optional, keyboard-accessible Observe / Understand / Build robotic-arm illustration.
 - `assets/`: favicon and social-sharing image.

@@ -179,7 +179,7 @@ nav a {
   font-size:15px;
   text-decoration:none;
 }
-nav a:last-child {
+.site-header nav a:last-child {
   color:var(--green);
 }
 .hero {
@@ -531,6 +531,259 @@ h3 {
 .site-footer a {
   text-decoration:none;
 }
+/* A short overview with dedicated technical reading paths. */
+.about.section,.work.section {
+  padding-block:64px;
+}
+.current-focus {
+  display:grid;
+  grid-template-columns:155px minmax(0,1fr);
+  gap:8px 20px;
+  border-left:2px solid #91a789;
+  padding:14px 0 14px 20px;
+  margin:26px 0;
+}
+.focus-label {
+  font-size:14px;
+  font-weight:600;
+  color:var(--green);
+}
+.current-focus p {
+  font-size:16px;
+  color:var(--muted);
+  line-height:1.7;
+  margin:0;
+}
+.personal-note {
+  border-top:1px solid var(--line);
+  padding-top:22px;
+}
+.personal-note p:last-child {
+  margin-bottom:0;
+}
+.work .section-body {
+  max-width:none;
+}
+.work .section-intro {
+  margin-bottom:30px;
+}
+.work-grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:24px;
+}
+.work-card {
+  min-width:0;
+  padding:28px;
+  border:1px solid var(--line);
+  display:flex;
+  flex-direction:column;
+}
+.work-card h3 {
+  font-size:30px;
+  margin-bottom:16px;
+}
+.work-card>p {
+  font-size:16px;
+  line-height:1.8;
+  color:#4e5a50;
+  margin-bottom:20px;
+}
+.work-card .work-category {
+  font:12px/1.6 var(--mono);
+  color:var(--accent);
+}
+.work-card .card-evidence {
+  font-size:14px;
+  line-height:1.8;
+  color:var(--green);
+  margin-bottom:24px;
+}
+.work-card a {
+  text-decoration-color:#9fae96;
+}
+.card-link {
+  margin-top:auto;
+  align-self:flex-start;
+  min-height:44px;
+  padding-block:8px;
+  display:inline-flex;
+  align-items:center;
+}
+.case-layout {
+  display:grid;
+  grid-template-columns:180px minmax(0,800px);
+  gap:72px;
+  justify-content:center;
+  align-items:start;
+  padding-block:52px 80px;
+}
+.case-nav {
+  position:sticky;
+  top:30px;
+}
+.case-nav-label {
+  font:12px/1.6 var(--mono);
+  letter-spacing:1px;
+  color:var(--muted);
+  margin:32px 0 10px;
+}
+.case-nav nav {
+  display:block;
+}
+.case-nav nav a {
+  display:block;
+  font-size:14px;
+  line-height:1.6;
+  padding-block:9px;
+}
+.case-study {
+  min-width:0;
+}
+.case-heading .eyebrow {
+  color:var(--accent);
+  margin-bottom:18px;
+}
+.case-heading h1 {
+  font-size:clamp(38px,4.1vw,60px);
+  line-height:1.12;
+  letter-spacing:-1.8px;
+  margin-bottom:24px;
+}
+.case-summary {
+  font:21px/1.65 var(--serif);
+  color:var(--green);
+  margin-bottom:20px;
+}
+.case-meta {
+  color:var(--muted);
+  font-size:14px;
+  line-height:1.7;
+  margin-bottom:36px;
+}
+.case-section {
+  padding-block:34px;
+  border-top:1px solid var(--line);
+}
+.case-section h2 {
+  font-size:32px;
+  letter-spacing:-.7px;
+  margin-bottom:24px;
+}
+.case-section h3 {
+  font-size:25px;
+  letter-spacing:-.3px;
+  margin:28px 0 14px;
+}
+.case-section p,.case-section li {
+  font-size:17px;
+  line-height:1.85;
+  color:#4e5a50;
+}
+.case-section p {
+  margin-bottom:18px;
+}
+.case-section p:last-child {
+  margin-bottom:0;
+}
+.case-section cite {
+  font-style:normal;
+}
+.evidence-panel,.comparison-panel {
+  background:#eaf0e5;
+  padding:26px;
+  margin-block:24px;
+}
+.case-section .evidence-label {
+  font:12px/1.6 var(--mono);
+  letter-spacing:1px;
+  color:var(--green);
+  margin-bottom:14px;
+}
+.evidence-panel h3 {
+  margin-top:0;
+}
+.evidence-panel a {
+  font-size:16px;
+}
+.equation {
+  margin-block:24px;
+  padding:24px 16px;
+  overflow-x:auto;
+  white-space:nowrap;
+  text-align:center;
+  background:#edf1e9;
+}
+.case-section .equation p {
+  font:23px/1.8 var(--serif);
+  color:var(--green);
+  margin:0;
+}
+.resource-list {
+  padding-left:22px;
+}
+.resource-list li {
+  padding-left:4px;
+  margin-bottom:14px;
+}
+.publication-list {
+  list-style:none;
+  padding:0;
+  margin:0;
+}
+.publication-list li {
+  padding-block:22px;
+  border-bottom:1px solid var(--line);
+}
+.publication-list li:first-child {
+  padding-top:0;
+}
+.publication-list p {
+  font-size:16px;
+  margin:8px 0 0;
+}
+.status-label {
+  display:block;
+  font-size:14px;
+  font-weight:600;
+  line-height:1.7;
+  color:var(--green);
+  margin-bottom:10px;
+}
+.resource-actions {
+  display:flex;
+  flex-wrap:wrap;
+  gap:16px 28px;
+  margin-top:28px;
+}
+.research-history {
+  margin:0;
+}
+.research-history>div+div {
+  margin-top:26px;
+}
+.research-history dt {
+  font-weight:600;
+  margin-bottom:6px;
+}
+.research-history dd {
+  color:var(--muted);
+  margin:0 0 6px;
+  line-height:1.8;
+}
+.project-pagination {
+  border-top:1px solid var(--line);
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:16px 28px;
+  padding-top:28px;
+}
+.project-pagination a {
+  font-size:14px;
+  text-decoration:underline;
+}
+
 @media(min-width:1500px) {
   .hero {
     padding-top:70px;
@@ -540,6 +793,9 @@ h3 {
   }
 }
 @media(max-width:1000px) {
+  .case-layout {grid-template-columns:150px minmax(0,1fr);gap:36px;}
+  .work-card {padding:24px;}
+
   .wrap,.page-layout {
     width:calc(100% - 72px);
   }
@@ -598,6 +854,24 @@ h3 {
   }
 }
 @media(max-width:720px) {
+  .about.section,.work.section {padding-block:48px;}
+  .current-focus {grid-template-columns:1fr;gap:6px;padding-left:16px;}
+  .work-grid {grid-template-columns:1fr;gap:18px;}
+  .work-card {padding:24px;}
+  .work-card h3 {font-size:28px;}
+  .case-layout {display:block;padding-block:30px 50px;}
+  .case-nav {position:static;margin-bottom:32px;}
+  .case-nav-label {display:none;}
+  .case-nav nav {display:flex;flex-wrap:wrap;gap:0 18px;margin-top:14px;}
+  .case-nav nav a {font-size:14px;}
+  .case-heading h1 {font-size:40px;letter-spacing:-1.3px;}
+  .case-summary {font-size:20px;}
+  .case-section {padding-block:28px;}
+  .case-section h2 {font-size:28px;}
+  .case-section h3 {font-size:24px;}
+  .case-section p,.case-section li {font-size:16px;}
+  .evidence-panel,.comparison-panel {padding:22px;}
+
   html {
     scroll-padding-top:22px;
   }
@@ -648,7 +922,7 @@ h3 {
   nav a {
     font-size:13px;
   }
-  nav a:last-child {
+  .site-header nav a:last-child {
     display:none;
   }
   .hero {
@@ -904,4 +1178,13 @@ h3 {
   .site-footer {
     font-size:13px;
   }
+}
+
+@media print {
+  .case-layout {display:block;width:100%;padding:0;}
+  .case-nav,.project-pagination {display:none;}
+  .work-grid {display:block;}
+  .work-card {break-inside:avoid;margin-bottom:18pt;}
+  .case-section {padding-block:15pt;}
+  .case-section p,.case-section li {font-size:11pt;}
 }
