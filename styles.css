@@ -110,11 +110,11 @@ a:focus-visible,button:focus-visible {
   margin:0;
 }
 .sidebar-history>div {
-  display:flex;
-  justify-content:space-between;
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
   align-items:baseline;
-  gap:12px;
-  margin-bottom:13px;
+  gap:2px 12px;
+  margin-bottom:16px;
 }
 .sidebar-history dt {
   font-size:15px;
@@ -126,6 +126,11 @@ a:focus-visible,button:focus-visible {
   line-height:1.5;
   color:var(--muted);
   white-space:nowrap;
+}
+.sidebar-history .sidebar-detail {
+  grid-column:1 / -1;
+  margin:0;
+  white-space:normal;
 }
 .sidebar-links {
   display:flex;
