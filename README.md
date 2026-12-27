@@ -1,6 +1,6 @@
 # Piyush Kumar — personal website
 
-A small, dependency-free personal website about curiosity, first-principles thinking, mathematics, and building AI systems. Designed for **https://piyushk7284.github.io/**.
+A small, static personal website about curiosity, first-principles thinking, mathematics, and building AI systems. Designed for **https://piyushk7284.github.io/**.
 
 ## Preview locally
 
@@ -34,6 +34,17 @@ An optional Actions workflow is saved at `.github/pages-workflow.example.yml`. I
 - `styles.css`: responsive layout, colors, typography, print styles, and reduced-motion support.
 - `script.js`: the optional, keyboard-accessible Observe / Understand / Build robotic-arm illustration.
 - `assets/`: favicon and social-sharing image.
+
+### Edit the Wasserstein formula
+
+The displayed integral is pre-rendered from `math/wasserstein.tex` with KaTeX. After editing the LaTeX source, run:
+
+```sh
+npm ci --ignore-scripts
+npm run render:math
+```
+
+Commit the generated HTML and `assets/vendor/katex/` together. The script copies the matching CSS, fonts, and license; visitors do not download a math JavaScript renderer. The normal preview and GitHub Pages deployment require no build step.
 
 All content and navigation remain usable without JavaScript. No analytics, trackers, third-party JavaScript, external fonts, or contact-form backend.
 

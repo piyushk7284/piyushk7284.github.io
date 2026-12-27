@@ -720,6 +720,35 @@ h3 {
   color:var(--green);
   margin:0;
 }
+.wasserstein-definition {
+  margin-block:28px;
+  padding:28px 18px;
+  overflow-x:auto;
+  color:var(--green);
+  background:#edf1e9;
+  font-size:20px;
+}
+.wasserstein-definition .katex-display {
+  margin:0;
+  min-width:max-content;
+}
+@media(max-width:720px) {
+  .wasserstein-definition {padding:24px 12px;font-size:16px;}
+  .wasserstein-definition .katex-display {min-width:0;}
+  .wasserstein-definition .katex-display > .katex {white-space:normal;}
+  /* KaTeX separates the two sides of the equality into natural break units. */
+  .wasserstein-definition .katex-html {
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    align-items:baseline;
+    row-gap:12px;
+    white-space:normal;
+  }
+}
+@media(max-width:360px) {
+  .wasserstein-definition {font-size:14px;}
+}
 .thesis-result {
   max-width:640px;
   margin:26px auto;
