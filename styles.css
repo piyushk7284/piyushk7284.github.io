@@ -275,26 +275,15 @@ h1 span {
   font:26px var(--serif);
   fill:var(--green);
 }
-.mass-label {
-  font:28px var(--serif);
+.joint-label {
+  font:20px var(--serif);
   fill:var(--green);
 }
-@keyframes mass-motion {
-  0%,100% {transform:translateX(0)}
-  25% {transform:translateX(24px)}
-  75% {transform:translateX(-24px)}
+.reach-target {
+  transition:opacity .3s;
 }
-@keyframes spring-motion {
-  0%,100% {transform:scaleX(1)}
-  25% {transform:scaleX(1.12245)}
-  75% {transform:scaleX(.87755)}
-}
-.math-story[data-stage=build] .moving-mass {
-  animation:mass-motion 4s ease-in-out infinite;
-}
-.math-story[data-stage=build] .spring {
-  transform-origin:84px 187px;
-  animation:spring-motion 4s ease-in-out infinite;
+.math-story[data-reached=true] .reach-target {
+  opacity:0;
 }
 .figure-controls {
   text-align:center;

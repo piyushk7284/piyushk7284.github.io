@@ -30,7 +30,7 @@ An optional Actions workflow is saved at `.github/pages-workflow.example.yml`. I
 
 - `index.html`: personal narrative, selected research, side projects, a compact education/experience sidebar, and contact links.
 - `styles.css`: responsive layout, colors, typography, print styles, and reduced-motion support.
-- `script.js`: the optional, keyboard-accessible Observe / Understand / Build illustration.
+- `script.js`: the optional, keyboard-accessible Observe / Understand / Build robotic-arm illustration.
 - `assets/`: favicon and social-sharing image.
 
 All content and navigation remain usable without JavaScript. No analytics, trackers, third-party JavaScript, external fonts, or contact-form backend.

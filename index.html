@@ -14,8 +14,8 @@
   <meta property="og:image" content="https://piyushk7284.github.io/assets/social-card.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="styles.css?v=20261227-mathematics">
-  <script src="script.js?v=20261227-mathematics" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261227-physical-ai">
+  <script src="script.js?v=20261227-physical-ai" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -73,45 +73,63 @@
       </div>
 
       <figure class="math-story" data-stage="observe">
-        <div class="figure-kicker">CURIOSITY, TAKING SHAPE</div>
         <svg class="story-art" viewBox="0 0 480 350" role="img" aria-labelledby="story-title story-description">
-          <title id="story-title">From curiosity to understanding to building</title>
-          <desc id="story-description">A tangled pattern invites a closer look. Explore the stages to uncover a mathematical relationship and a working spring-and-mass system.</desc>
+          <title id="story-title">Physical AI: from perception to action</title>
+          <desc id="story-description">A camera observes an object on a table beside a robotic arm. Explore how perception, joint geometry, and motion connect.</desc>
           <defs>
             <pattern id="story-grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#b7c2b5" opacity=".55"/></pattern>
+            <g id="robot-scene">
+              <path d="M56 260H418M294 245H396M304 245V260M386 245V260" fill="none" stroke="#a7b5a7" stroke-width="2"/>
+              <rect x="317" y="217" width="26" height="28" rx="2" fill="#d6b59d" stroke="#af4e2e" stroke-width="2"/>
+              <path d="M76 260V252Q76 243 86 243H130Q140 243 140 252V260" fill="#dce6d6" stroke="#345c42" stroke-width="2"/>
+            </g>
+            <g id="robot-rest" fill="var(--paper)" stroke="#345c42">
+              <path d="M108 244L124.47 119.08L250 130" fill="none" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="108" cy="244" r="12" stroke-width="3"/><circle cx="124.47" cy="119.08" r="10" stroke-width="3"/><circle cx="250" cy="130" r="7" stroke-width="2"/>
+              <path d="M250 130V140M230 169V140H270V169M230 169H238M270 169H262" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+            <g id="robot-camera" fill="var(--paper)" stroke="#345c42" stroke-width="2">
+              <rect x="65" y="74" width="38" height="26" rx="4"/><circle cx="84" cy="87" r="7"/><path d="M75 74l4-7h13l4 7M84 100v13m-14 0h28" fill="none"/>
+            </g>
           </defs>
           <rect width="480" height="350" fill="url(#story-grid)"/>
           <path d="M28 74v-20h20M432 54h20v20M28 276v20h20M432 296h20v-20" fill="none" stroke="#a7b5a7"/>
           <g class="story-stage stage-observe" aria-hidden="false">
-            <g fill="none" stroke-linecap="round" stroke-width="2">
-              <path d="M72 216C159 39 339 295 383 127S101 91 134 231S374 236 350 115S132 80 94 177S289 290 355 197S194 54 172 128S214 251 299 223" stroke="#345c42"/>
-              <path d="M85 114C249 35 369 274 272 271S327 78 384 166S190 268 116 173S289 71 319 154S180 250 196 170" stroke="#8d9d85"/>
-              <path d="M104 253C88 95 360 60 348 241S114 191 223 90S401 211 274 219S163 125 238 145" stroke="#af4e2e" opacity=".65"/>
-            </g>
-            <g fill="#345c42"><circle cx="134" cy="231" r="4"/><circle cx="350" cy="115" r="4"/><circle cx="172" cy="128" r="4"/></g>
-            <text x="240" y="326" class="diagram-label" text-anchor="middle">A pattern worth looking into.</text>
+            <use href="#robot-scene"/>
+            <use href="#robot-rest" opacity=".35"/>
+            <use href="#robot-camera"/>
+            <path d="M105 87L306 205M105 87L354 251" fill="none" stroke="#91a789" stroke-dasharray="4 6"/>
+            <g fill="#8d9d85" opacity=".7"><circle cx="290" cy="191" r="2"/><circle cx="318" cy="199" r="2"/><circle cx="355" cy="211" r="2"/><circle cx="366" cy="237" r="2"/><circle cx="299" cy="228" r="2"/><circle cx="351" cy="262" r="2"/><circle cx="277" cy="249" r="2"/><circle cx="378" cy="199" r="2"/></g>
+            <path d="M306 219v-14h14M340 205h14v14M354 237v14h-14M320 251h-14v-14" fill="none" stroke="#af4e2e" stroke-width="2"/>
+            <text x="330" y="185" class="diagram-label" text-anchor="middle">object</text>
+            <text x="240" y="326" class="diagram-label" text-anchor="middle">Perceive the world.</text>
           </g>
           <g class="story-stage stage-understand" aria-hidden="true">
-            <path d="M66 188H414M151 252V104" fill="none" stroke="#a7b5a7"/>
-            <path d="M98 188C120 188 120 126 151 126S182 250 213 250S244 126 275 126S306 250 337 250S368 188 390 188" fill="none" stroke="#345c42" stroke-width="3"/>
-            <path d="M151 126V188M275 126V188" stroke="#91a789" stroke-dasharray="4 5"/>
-            <circle cx="275" cy="126" r="5" fill="#af4e2e"/>
-            <text x="240" y="76" class="relationship" text-anchor="middle">x(t) = A cos(ωt)</text>
-            <text x="410" y="211" class="diagram-label">t</text>
-            <text x="131" y="112" class="diagram-label">x</text>
-            <text x="240" y="326" class="diagram-label" text-anchor="middle">A simple relationship underneath.</text>
+            <use href="#robot-scene"/>
+            <use href="#robot-rest"/>
+            <path d="M250 130C294 110 332 154 330 197M108 244H167M124 119V77" fill="none" stroke="#af4e2e" stroke-dasharray="5 5" stroke-width="1.5"/>
+            <circle cx="330" cy="197" r="8" fill="var(--paper)" stroke="#af4e2e" stroke-width="2"/>
+            <path d="M330 184v26M317 197h26" stroke="#af4e2e"/>
+            <text x="240" y="76" class="relationship" text-anchor="middle">p = f(θ₁, θ₂)</text>
+            <text x="82" y="222" class="joint-label">θ₁</text><text x="142" y="111" class="joint-label">θ₂</text>
+            <text x="240" y="326" class="diagram-label" text-anchor="middle">Connect geometry to a plan.</text>
           </g>
           <g class="story-stage stage-build" aria-hidden="true">
-            <path d="M84 112V251M74 118l-13 13m13 5-13 13m13 5-13 13m13 5-13 13m13 5-13 13m13 5-13 13m13 5-13 13M84 251H411" fill="none" stroke="#a7b5a7" stroke-width="2"/>
-            <path class="spring" d="M84 187H105l10-20 20 40 20-40 20 40 20-40 20 40 20-40 20 40 10-20H280" fill="none" stroke="#345c42" stroke-width="3" stroke-linejoin="round"/>
-            <g class="moving-mass">
-              <rect x="280" y="150" width="76" height="76" rx="5" fill="#e0e9dc" stroke="#345c42" stroke-width="2"/>
-              <text x="318" y="196" class="mass-label" text-anchor="middle">m</text>
-              <circle cx="295" cy="237" r="8" fill="var(--paper)" stroke="#345c42" stroke-width="2"/><circle cx="341" cy="237" r="8" fill="var(--paper)" stroke="#345c42" stroke-width="2"/>
+            <use href="#robot-scene"/>
+            <use href="#robot-camera" opacity=".55"/>
+            <path d="M250 130C294 110 332 154 330 197" fill="none" stroke="#af4e2e" stroke-dasharray="5 5" stroke-width="1.5"/>
+            <circle class="reach-target" cx="330" cy="197" r="8" fill="none" stroke="#af4e2e" stroke-width="2"/>
+            <g class="robot-arm" fill="var(--paper)" stroke="#345c42">
+              <path class="arm-links" d="M108 244L124.47 119.08L250 130" fill="none" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="108" cy="244" r="12" stroke-width="3"/>
+              <circle class="arm-elbow" cx="124.47" cy="119.08" r="10" stroke-width="3"/>
+              <g class="arm-tool" transform="translate(250 130)">
+                <circle r="7" stroke-width="2"/>
+                <path d="M0 0V10M-20 39V10H20V39M-20 39H-12M20 39H12" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
             </g>
-            <text x="240" y="76" class="relationship" text-anchor="middle">ω = √(k / m)</text>
-            <text x="240" y="292" class="diagram-label" text-anchor="middle">stiffness · mass · motion</text>
-            <text x="240" y="326" class="diagram-label" text-anchor="middle">Understanding, put to work.</text>
+            <text x="240" y="76" class="diagram-label" text-anchor="middle">perception · planning · control</text>
+            <text x="240" y="326" class="diagram-label" text-anchor="middle">Turn understanding into action.</text>
           </g>
         </svg>
         <div class="figure-controls">
@@ -120,7 +138,7 @@
             <button class="stage-button" type="button" data-stage="understand" aria-pressed="false" aria-controls="story-description">Understand</button>
             <button class="stage-button" type="button" data-stage="build" aria-pressed="false" aria-controls="story-description">Build</button>
           </div>
-          <figcaption id="story-caption" aria-live="polite">Every question is a place to begin.</figcaption>
+          <figcaption id="story-caption" aria-live="polite">What does it take to act in the real world?</figcaption>
         </div>
       </figure>
       <div class="hero-footnote"><span>MATHEMATICS</span><span>MACHINE LEARNING</span><span>SYSTEMS</span><span class="hero-footnote-note">A few ways of looking at the same world.</span></div>
