@@ -454,6 +454,7 @@ h3 {
 }
 .tinkering-inner {
   padding-block:85px;
+  padding-inline:clamp(24px,3vw,48px);
   display:grid;
   grid-template-columns:1fr 1fr;
   gap:24px 72px;
