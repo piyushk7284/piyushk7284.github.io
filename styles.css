@@ -715,6 +715,7 @@ h3 {
   background:#edf1e9;
 }
 .case-section .equation p {
+  min-width:max-content;
   font:23px/1.8 var(--serif);
   color:var(--green);
   margin:0;
