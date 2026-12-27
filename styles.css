@@ -208,7 +208,7 @@ h1,h2,h3 {
   font-weight:400;
 }
 h1 {
-  font-size:clamp(52px,5vw,78px);
+  font-size:clamp(44px,4.3vw,70px);
   letter-spacing:-2.8px;
   line-height:1.07;
   margin-bottom:28px;
@@ -238,7 +238,7 @@ h1 span {
 .hero-link span {
   margin-left:18px;
 }
-.black-box {
+.math-story {
   margin:18px 0 0;
   min-width:0;
   align-self:center;
@@ -251,64 +251,83 @@ h1 span {
   color:var(--muted);
   margin-bottom:12px;
 }
-.box-art {
+.story-art {
   width:100%;
   height:auto;
   display:block;
   overflow:visible;
 }
 .diagram-label {
-  font:11px var(--mono);
+  font:14px var(--mono);
   fill:#61745f;
 }
-.open-box {
+.story-stage {
   opacity:0;
-  transform:translateY(12px);
-  transition:opacity .45s ease,transform .6s ease;
+  transition:opacity .35s ease;
   pointer-events:none;
 }
-.open-box text {
-  font:13px var(--mono);
+.math-story[data-stage=observe] .stage-observe,
+.math-story[data-stage=understand] .stage-understand,
+.math-story[data-stage=build] .stage-build {
+  opacity:1;
+}
+.relationship {
+  font:26px var(--serif);
   fill:var(--green);
 }
-.closed-box {
-  opacity:1;
-  transition:opacity .4s ease,transform .6s ease;
-  transform-origin:50% 50%;
+.mass-label {
+  font:28px var(--serif);
+  fill:var(--green);
 }
-.black-box[data-open=true] .closed-box {
-  opacity:0;
-  transform:translateY(-12px) scale(.95);
+@keyframes mass-motion {
+  0%,100% {transform:translateX(0)}
+  25% {transform:translateX(24px)}
+  75% {transform:translateX(-24px)}
 }
-.black-box[data-open=true] .open-box {
-  opacity:1;
-  transform:none;
+@keyframes spring-motion {
+  0%,100% {transform:scaleX(1)}
+  25% {transform:scaleX(1.12245)}
+  75% {transform:scaleX(.87755)}
+}
+.math-story[data-stage=build] .moving-mass {
+  animation:mass-motion 4s ease-in-out infinite;
+}
+.math-story[data-stage=build] .spring {
+  transform-origin:84px 187px;
+  animation:spring-motion 4s ease-in-out infinite;
 }
 .figure-controls {
   text-align:center;
   min-height:100px;
   padding-top:14px;
 }
-.box-toggle {
+.story-controls {
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:8px;
+}
+.story-controls[hidden] {
+  display:none;
+}
+.stage-button {
   border:1px solid #a8b6a2;
   border-radius:50px;
-  padding:10px 19px;
+  padding:10px 15px;
   background:transparent;
-  font:13px var(--sans);
+  font:14px var(--sans);
   color:var(--ink);
   cursor:pointer;
-  min-height:42px;
-  transition:background .2s;
+  min-height:44px;
+  transition:background .2s,color .2s;
 }
-.box-toggle:hover {
+.stage-button:hover {
   background:#eaf0e5;
 }
-.toggle-icon {
-  font:18px var(--mono);
-  display:inline-block;
-  margin-right:8px;
-  vertical-align:-1px;
-  line-height:1;
+.stage-button[aria-pressed=true] {
+  background:var(--green);
+  border-color:var(--green);
+  color:#fff;
 }
 .figure-controls figcaption {
   font-size:12px;
@@ -564,7 +583,7 @@ h3 {
     grid-template-columns:1.05fr 1fr;
   }
   h1 {
-    font-size:64px;
+    font-size:clamp(44px,6vw,60px);
   }
   .hero-intro {
     font-size:17px;
@@ -655,7 +674,7 @@ h3 {
     margin-bottom:25px;
   }
   h1 {
-    font-size:clamp(56px,10vw,75px);
+    font-size:clamp(36px,9.8vw,64px);
     letter-spacing:-2.5px;
     margin-bottom:25px;
   }
@@ -666,7 +685,7 @@ h3 {
   .hero-description {
     font-size:16px;
   }
-  .black-box {
+  .math-story {
     width:min(100%,440px);
     margin-top:47px;
     align-self:center;
@@ -678,7 +697,7 @@ h3 {
     padding-top:5px;
     min-height:100px;
   }
-  .box-art {
+  .story-art {
     max-height:310px;
   }
   .hero-footnote {
@@ -826,7 +845,7 @@ h3 {
   .sidebar-group {
     margin:0;
   }
-  .site-header,nav,.black-box,.hero-link,.hero-footnote,.site-footer {
+  .site-header,nav,.math-story,.hero-link,.hero-footnote,.site-footer {
     display:none;
   }
   .hero {
@@ -871,7 +890,7 @@ h3 {
 .figure-kicker,.work-category,.section-aside .eyebrow,.contact .eyebrow {
   font-size:12px;
 }
-.box-toggle,.work-links a,.figure-controls figcaption,.text-link,.site-footer {
+.stage-button,.work-links a,.figure-controls figcaption,.text-link,.site-footer {
   font-size:14px;
 }
 @media(max-width:720px) {
