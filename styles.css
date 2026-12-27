@@ -720,6 +720,21 @@ h3 {
   color:var(--green);
   margin:0;
 }
+.thesis-result {
+  max-width:640px;
+  margin:26px auto;
+}
+.thesis-result img {
+  display:block;
+  width:100%;
+  height:auto;
+}
+.thesis-result figcaption {
+  margin-top:16px;
+  font-size:14px;
+  line-height:1.7;
+  color:var(--muted);
+}
 .resource-list {
   padding-left:22px;
 }
