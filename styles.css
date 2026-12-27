@@ -720,7 +720,7 @@ h3 {
   color:var(--green);
   margin:0;
 }
-.wasserstein-definition {
+.typeset-equation {
   margin-block:28px;
   padding:28px 18px;
   overflow-x:auto;
@@ -728,16 +728,16 @@ h3 {
   background:#edf1e9;
   font-size:20px;
 }
-.wasserstein-definition .katex-display {
+.typeset-equation .katex-display {
   margin:0;
   min-width:max-content;
 }
 @media(max-width:720px) {
-  .wasserstein-definition {padding:24px 12px;font-size:16px;}
-  .wasserstein-definition .katex-display {min-width:0;}
-  .wasserstein-definition .katex-display > .katex {white-space:normal;}
-  /* KaTeX separates the two sides of the equality into natural break units. */
-  .wasserstein-definition .katex-html {
+  .typeset-equation {padding:24px 12px;font-size:16px;}
+  .typeset-equation .katex-display {min-width:0;}
+  .typeset-equation .katex-display > .katex {white-space:normal;}
+  /* KaTeX separates the two sides of the relation into natural break units. */
+  .typeset-equation .katex-html {
     display:flex;
     flex-wrap:wrap;
     justify-content:center;
@@ -747,7 +747,25 @@ h3 {
   }
 }
 @media(max-width:360px) {
-  .wasserstein-definition {font-size:14px;}
+  .typeset-equation {font-size:14px;}
+}
+.case-section h4 {
+  font-size:21px;
+  margin:28px 0 16px;
+}
+.math-key {margin:24px 0;}
+.math-key > div {
+  display:grid;
+  grid-template-columns:90px minmax(0,1fr);
+  gap:20px;
+  padding:16px 0;
+  border-bottom:1px solid var(--line);
+}
+.math-key dt {font:22px/1.6 var(--serif);color:var(--green);}
+.math-key dd {margin:0;font-size:17px;line-height:1.8;color:#4e5a50;}
+@media(max-width:720px) {
+  .math-key > div {grid-template-columns:62px minmax(0,1fr);gap:14px;}
+  .math-key dd {font-size:16px;}
 }
 .thesis-result {
   max-width:640px;

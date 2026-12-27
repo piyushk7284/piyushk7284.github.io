@@ -15,13 +15,13 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
   <link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css?v=0.19.4">
-  <link rel="stylesheet" href="../../styles.css?v=20261227-wasserstein-integral">
+  <link rel="stylesheet" href="../../styles.css?v=20261227-foundations">
   <script src="../../script.js?v=20261227-physical-ai" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header wrap">
-    <a class="wordmark" href="../../#home" aria-label="Piyush Kumar, home">piyush<span class="wordmark-dot">.</span></a>
+    <a class="wordmark" href="../../#home" aria-label="Home">Home</a>
     <nav aria-label="Main navigation">
       <a href="../../#about">About</a>
       <a href="../../#work">Work</a>
@@ -46,7 +46,7 @@
         <h2 id="problem-title">Why this question?</h2>
         <p>A pattern can move without becoming an entirely different pattern. Yet a comparison that only checks values at corresponding locations can miss that connection. I was drawn to the idea of measuring difference through the cost of transforming one distribution into another.</p>
         <p>Optimal transport makes that intuition precise. Wasserstein distances bring the geometry of the underlying space into how we compare probability distributions. For me, the appeal was the meeting of analysis, probability, and optimization, and the possibility of turning that mathematics into useful ways of working with data.</p>
-        <div class="wasserstein-definition" tabindex="0" role="region" aria-label="Continuous definition of the p-Wasserstein distance">
+        <div class="typeset-equation" tabindex="0" role="region" aria-label="Continuous definition of the p-Wasserstein distance">
 <!-- wasserstein:start -->
 <span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>W</mi><mi>p</mi></msub><mo stretchy="false">(</mo><mi>μ</mi><mo separator="true">,</mo><mi>ν</mi><mo stretchy="false">)</mo><mo>=</mo><msup><mrow><mo fence="true">(</mo><munder><mrow><mi>inf</mi><mo>⁡</mo></mrow><mrow><mi>π</mi><mo>∈</mo><mi mathvariant="normal">Π</mi><mo stretchy="false">(</mo><mi>μ</mi><mo separator="true">,</mo><mi>ν</mi><mo stretchy="false">)</mo></mrow></munder><msub><mo>∫</mo><mrow><mi mathvariant="script">X</mi><mo>×</mo><mi mathvariant="script">X</mi></mrow></msub><mi>d</mi><mo stretchy="false">(</mo><mi>x</mi><mo separator="true">,</mo><mi>y</mi><msup><mo stretchy="false">)</mo><mi>p</mi></msup><mtext> </mtext><mi mathvariant="normal">d</mi><mi>π</mi><mo stretchy="false">(</mo><mi>x</mi><mo separator="true">,</mo><mi>y</mi><mo stretchy="false">)</mo><mo fence="true">)</mo></mrow><mrow><mtext> ⁣</mtext><mn>1</mn><mi mathvariant="normal">/</mi><mi>p</mi></mrow></msup></mrow><annotation encoding="application/x-tex">W_p(\mu,\nu)
 = \left(

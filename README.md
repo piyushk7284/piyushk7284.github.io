@@ -35,9 +35,9 @@ An optional Actions workflow is saved at `.github/pages-workflow.example.yml`. I
 - `script.js`: the optional, keyboard-accessible Observe / Understand / Build robotic-arm illustration.
 - `assets/`: favicon and social-sharing image.
 
-### Edit the Wasserstein formula
+### Edit the mathematical formulas
 
-The displayed integral is pre-rendered from `math/wasserstein.tex` with KaTeX. After editing the LaTeX source, run:
+The Wasserstein integral and Lipschitz bound are pre-rendered from `math/wasserstein.tex` and `math/lipschitz.tex` with KaTeX. After editing the LaTeX sources, run:
 
 ```sh
 npm ci --ignore-scripts
