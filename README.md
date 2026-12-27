@@ -28,7 +28,7 @@ An optional Actions workflow is saved at `.github/pages-workflow.example.yml`. I
 
 ## Edit
 
-- `index.html`: personal narrative, selected research, side project, professional context, and contact links.
+- `index.html`: personal narrative, selected research, side projects, a compact education/experience sidebar, and contact links.
 - `styles.css`: responsive layout, colors, typography, print styles, and reduced-motion support.
 - `script.js`: the optional, keyboard-accessible black-box interaction.
 - `assets/`: favicon and social-sharing image.
