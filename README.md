@@ -37,7 +37,7 @@ An optional Actions workflow is saved at `.github/pages-workflow.example.yml`. I
 
 ### Edit the mathematical formulas
 
-The Wasserstein integral and Lipschitz bound are pre-rendered from `math/wasserstein.tex` and `math/lipschitz.tex` with KaTeX. After editing the LaTeX sources, run:
+The Wasserstein integral, neural tangent kernel definition, and Lipschitz bound are pre-rendered from `math/wasserstein.tex`, `math/ntk.tex`, and `math/lipschitz.tex` with KaTeX. After editing the LaTeX sources, run:
 
 ```sh
 npm ci --ignore-scripts

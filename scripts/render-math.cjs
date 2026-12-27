@@ -7,6 +7,7 @@ const katex = require('katex');
 const root = path.resolve(__dirname, '..');
 const equations = [
   { id: 'wasserstein', page: 'work/geometry-language/index.html' },
+  { id: 'ntk', page: 'work/neural-foundations/index.html' },
   { id: 'lipschitz', page: 'work/neural-foundations/index.html' },
 ];
 for (const equation of equations) {
@@ -34,4 +35,4 @@ fs.mkdirSync(path.join(target, 'fonts'), { recursive: true });
 fs.copyFileSync(path.join(dist, 'katex.min.css'), path.join(target, 'katex.min.css'));
 fs.copyFileSync(path.join(dist, '../LICENSE'), path.join(target, 'LICENSE'));
 fs.cpSync(path.join(dist, 'fonts'), path.join(target, 'fonts'), { recursive: true });
-console.log('Rendered the Wasserstein and Lipschitz equations and copied local KaTeX assets.');
+console.log('Rendered the mathematical equations and copied local KaTeX assets.');
