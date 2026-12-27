@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f9faf7">
   <title>Synthetic data &amp; simulation — Piyush Kumar</title>
-  <meta name="description" content="I work on controllable generation and physics-based simulation to create useful supervision and reduce the gap between synthetic training data and real clinical images.">
+  <meta name="description" content="I generate controllable training data where real examples are scarce, expensive, or difficult to collect at scale, then test whether the gains transfer to real clinical images.">
   <link rel="canonical" href="https://piyushk7284.github.io/work/synthetic-data/">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Synthetic data &amp; simulation — Piyush Kumar">
-  <meta property="og:description" content="I work on controllable generation and physics-based simulation to create useful supervision and reduce the gap between synthetic training data and real clinical images.">
+  <meta property="og:description" content="I generate controllable training data where real examples are scarce, expensive, or difficult to collect at scale, then test whether the gains transfer to real clinical images.">
   <meta property="og:url" content="https://piyushk7284.github.io/work/synthetic-data/">
   <meta property="og:image" content="https://piyushk7284.github.io/assets/social-card.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -37,11 +37,11 @@
     <article class="case-study">
       <header class="case-heading">
         <p class="eyebrow">SYNTHETIC DATA &amp; SIMULATION</p>
-        <h1>How can synthetic data add value and bridge the sim-to-real gap?</h1>
-        <p class="case-summary">I work on controllable generation and physics-based simulation to create useful supervision and reduce the gap between synthetic training data and real clinical images.</p>
+        <h1>Can synthetic data bridge data gaps and improve real-world performance?</h1>
+        <p class="case-summary">I generate controllable training data where real examples are scarce, expensive, or difficult to collect at scale, then test whether the gains transfer to real clinical images.</p>
         <p class="case-meta">Qure.ai · Diffusion models, GANs, and image formation</p>
       </header>
-      <section class="case-section" id="problem" aria-labelledby="problem-title"><h2 id="problem-title">The question</h2><p>Medical data is difficult to collect and annotate. Even when images are available, the training set can entangle an abnormality with something incidental, such as the patient’s age.</p><p>I work on generating data whose properties we can control, with attention to both image formation and the cues that learning algorithms use.</p></section>
+      <section class="case-section" id="problem" aria-labelledby="problem-title"><h2 id="problem-title">The question</h2><p>Some of the data a model needs is expensive to annotate, difficult to acquire, or impractical to collect at the required scale. Rare findings, paired images, and specific patient characteristics can leave important gaps in a training set.</p><p>I work on synthesizing useful examples for those gaps. The test is downstream performance on real clinical data: do models trained with synthetic supervision generalize beyond the images we generated?</p></section>
       <section class="case-section" id="approach" aria-labelledby="approach-title"><h2 id="approach-title">Approach</h2><h3>Control a nodule’s appearance</h3><p>I co-authored work on mask-conditioned diffusion with per-characteristic LoRA adapters. Composing the adapters with orthogonality regularization helps reduce interference while controlling nodule size, shape, and radiological appearance.</p>
  <h3>Create paired supervision from CT</h3><p>As joint first author on anatomy-decomposed CT projection research, I worked on a pipeline using per-tissue polychromatic attenuation, iterative bone segmentation, 3D component pruning, and density-domain inpainting to produce pixel-aligned supervision.</p><p>I enjoy moving between mathematical foundations and implementation. Geometry and optimization interest me as much as C/C++, CUDA, and computer architecture. In this work, I wrote and optimized CUDA code to project CT volumes into synthetic X-rays.</p><p>Synthetic pairs train predict-and-subtract bone-suppression models. The study evaluates transfer to four public chest X-ray datasets without per-dataset adaptation, with downstream detection assessed using RetinaNet and Faster R-CNN.</p>
  <h3 id="age-confounding">Challenge age-related shortcuts</h3><p>For some abnormalities, the available positive examples come mostly from older patients. A model can learn age-related appearance as a proxy for disease. We trained a variant of CycleGAN to synthetically age and de-age chest X-rays, varying age-related appearance with the aim of reducing that reliance.</p></section>
