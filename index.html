@@ -168,11 +168,13 @@
         <h2 id="work-title">Where that curiosity<br>has taken me.</h2>
         <p class="section-intro">At <a href="https://www.qure.ai/">Qure.ai</a>, I work on medical image understanding, vision-language models, and the connection between visual perception and reasoning.</p>
         <p class="section-intro">My contributions have helped shape products including <a href="https://www.qure.ai/product/lung-nodule-management">qXR for early lung cancer detection</a> and <a href="https://www.qure.ai/platform">qCT CAC for coronary artery calcium analysis</a>. qCT CAC received <a href="https://www.accessdata.fda.gov/cdrh_docs/pdf26/K262558.pdf">FDA 510(k) clearance in November 2026</a>. Seeing research become a product brings the details into focus: what the model learns, how the system behaves, and whether it helps with the problem at hand. A few threads from that work:</p>
-        <article class="exploration">
-          <div class="work-category">SIMULATION & SYNTHETIC DATA</div>
-          <h3>Can we learn from images<br>we can’t easily collect?</h3>
+        <article class="exploration" id="synthetic-data">
+          <div class="work-category">SIMULATION &amp; SYNTHETIC DATA</div>
+          <h3>Can better data help models<br>learn the right things?</h3>
           <p>Medical data is difficult to collect and annotate. I work on controllable image generation and physics-based simulation, from diffusion models that let us vary a nodule’s appearance to CT-derived X-rays that provide anatomically paired training data.</p>
-          <p class="work-reflection">The question that interests me: what must a simulation preserve for learning to transfer to the real world?</p>
+          <p id="age-confounding">Synthetic data also gives us a way to challenge shortcuts. When positive examples of an abnormality come mostly from older patients, a model can use age-related appearance as a proxy for disease. We trained a variant of CycleGAN to synthetically age and de-age chest X-rays, varying age-related appearance in the training data with the aim of reducing that reliance.</p>
+          <p class="research-reference"><span class="research-status">Under review at CVPR 2027</span><br>Bone-Restricted Age Translation for Coronary Calcium Detection on Chest Radiographs</p>
+          <p class="work-reflection">What should synthetic data preserve, and what should it let us change?</p>
           <div class="work-links">
             <a href="https://proceedings.mlr.press/v315/singh26a.html">Nodule synthesis · MIDL 2026</a>
             <a href="https://arxiv.org/abs/2609.24937">CT-to-X-ray research · arXiv</a>
@@ -184,14 +186,6 @@
             <p class="patent-title"><a href="https://www.quickcompany.in/patents/202521074105-3115">A System and a Method for Controlled Generation of Synthetic Features</a></p>
             <p class="research-reference">Co-inventor · IN 202521074105 A · Published application, 2025</p>
           </aside>
-        </article>
-        <article class="exploration" id="age-confounding">
-          <div class="work-category">SHORTCUT LEARNING &amp; SYNTHETIC DATA</div>
-          <h3>Is the model learning the abnormality,<br>or just the patient’s age?</h3>
-          <p>For some abnormalities, the available positive examples come only from older patients. That makes age a confounding variable: a model can learn to use age-related appearance as a shortcut, rather than recognizing the abnormality itself.</p>
-          <p>To address this, we trained a variant of CycleGAN to synthetically age and de-age chest X-rays. We use these generated images to vary age-related appearance in the training data, with the aim of reducing reliance on age as a proxy for disease.</p>
-          <p class="work-reflection">Changing the data helps us question what the model is actually learning.</p>
-          <p class="research-reference"><span class="research-status">Under review at CVPR 2027</span><br>Bone-Restricted Age Translation for Coronary Calcium Detection on Chest Radiographs</p>
         </article>
         <article class="exploration">
           <div class="work-category">VISION & LANGUAGE</div>
